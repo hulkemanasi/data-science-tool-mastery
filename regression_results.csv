@@ -1,0 +1,3 @@
+model,R2,MAE_$,MAPE_%
+Linear Regression,0.9419,493.97,11.79
+Random Forest,0.9826,267.05,6.39

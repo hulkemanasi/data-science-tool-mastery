@@ -1,0 +1,4 @@
+model,cv_accuracy,test_accuracy
+Logistic Regression,0.996,0.9881
+K-Nearest Neighbours,0.9879,0.9881
+Random Forest,0.9838,1.0
